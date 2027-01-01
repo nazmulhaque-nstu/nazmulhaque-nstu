@@ -1,4 +1,4 @@
-## Hi, I'm Md. Nazmol Haque
+## Hi, I'm Md. Nazmul Haque
 
 Lecturer of Accounting at Noakhali Science and Technology University (NSTU), Bangladesh. I study how machine learning can be used in accounting and auditing.
 
