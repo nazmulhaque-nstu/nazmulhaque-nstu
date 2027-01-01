@@ -14,4 +14,4 @@ His research interests cover Accounting Analytics, Audit Analytics, and Corporat
 
 Mr. Haque is open to research collaboration and welcomes fellow academics and researchers to connect.
 
-**Tools:** Python, Google Colab, Google Apps Script, Excel
+**Tools:** Python, Stata, Excel
